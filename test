@@ -1,0 +1,6 @@
+print("Hello! My Python setup works!")
+
+x = 10
+y = 20
+
+print(x + y)
